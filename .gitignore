@@ -1,9 +1,18 @@
+<<<<<<< HEAD
 # Binaries for programs and plugins
+=======
+# ============================================
+# Go
+# ============================================
+
+# Compiled binaries
+>>>>>>> 4fd50f0 (fresh commit)
 *.exe
 *.exe~
 *.dll
 *.so
 *.dylib
+<<<<<<< HEAD
 bin/
 
 # Test binary, built with `go test -c`
@@ -26,12 +35,45 @@ go.work.sum
 .env.local
 
 # IDEs and editors
+=======
+
+# Go test binaries
+*.test
+
+# Coverage output
+*.out
+coverage.*
+coverage/
+
+# Go workspace
+go.work
+go.work.sum
+
+# Build output
+bin/
+build/
+dist/
+
+# ============================================
+# Environment variables / Secrets
+# ============================================
+
+.env
+.env.*
+!.env.example
+
+# ============================================
+# IDE / Editors
+# ============================================
+
+>>>>>>> 4fd50f0 (fresh commit)
 .idea/
 .vscode/
 *.swp
 *.swo
 *~
 
+<<<<<<< HEAD
 # OS specific files
 .DS_Store
 .DS_Store?
@@ -44,3 +86,56 @@ Thumbs.db
 # Extras
 storage
 config\
+=======
+# Zed
+.zed/
+
+# ============================================
+# OS generated files
+# ============================================
+
+.DS_Store
+Thumbs.db
+
+# ============================================
+# Logs
+# ============================================
+
+*.log
+logs/
+
+# ============================================
+# Temporary files
+# ============================================
+
+tmp/
+temp/
+.cache/
+
+# Air hot reload
+.air.toml
+tmp/
+
+# ============================================
+# Local databases
+# ============================================
+
+*.db
+*.sqlite
+*.sqlite3
+
+# ============================================
+# Docker local overrides
+# ============================================
+
+docker-compose.override.yml
+
+# ============================================
+# Certificates / Keys
+# ============================================
+
+*.pem
+*.key
+*.crt
+/config
+>>>>>>> 4fd50f0 (fresh commit)
