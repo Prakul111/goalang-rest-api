@@ -1,14 +1,13 @@
-
 # ============================================
 # Go
 # ============================================
+
 # Compiled binaries
 *.exe
 *.exe~
 *.dll
 *.so
 *.dylib
-
 
 # Go test binaries
 *.test
@@ -44,6 +43,7 @@ dist/
 *.swp
 *.swo
 *~
+
 # Zed
 .zed/
 
@@ -85,6 +85,7 @@ tmp/
 # Docker local overrides
 # ============================================
 
+docker-compose.override.yml
 
 # ============================================
 # Certificates / Keys
