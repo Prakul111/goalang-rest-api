@@ -1,41 +1,14 @@
-<<<<<<< HEAD
-# Binaries for programs and plugins
-=======
+
 # ============================================
 # Go
 # ============================================
-
 # Compiled binaries
->>>>>>> 4fd50f0 (fresh commit)
 *.exe
 *.exe~
 *.dll
 *.so
 *.dylib
-<<<<<<< HEAD
-bin/
 
-# Test binary, built with `go test -c`
-*.test
-
-# Output of the go coverage tool, specifically when used with LiteIDE
-*.out
-coverage.txt
-coverage.html
-
-# Dependency directories (uncomment below to ignore vendor directory)
-# vendor/
-
-# Go workspace files (used for local multi-module development)
-go.work
-go.work.sum
-
-# Local environment variables
-.env
-.env.local
-
-# IDEs and editors
-=======
 
 # Go test binaries
 *.test
@@ -66,27 +39,11 @@ dist/
 # IDE / Editors
 # ============================================
 
->>>>>>> 4fd50f0 (fresh commit)
 .idea/
 .vscode/
 *.swp
 *.swo
 *~
-
-<<<<<<< HEAD
-# OS specific files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-
-# Extras
-storage
-config\
-=======
 # Zed
 .zed/
 
@@ -128,7 +85,6 @@ tmp/
 # Docker local overrides
 # ============================================
 
-docker-compose.override.yml
 
 # ============================================
 # Certificates / Keys
@@ -138,4 +94,3 @@ docker-compose.override.yml
 *.key
 *.crt
 /config
->>>>>>> 4fd50f0 (fresh commit)
